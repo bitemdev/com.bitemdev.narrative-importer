@@ -1,0 +1,11 @@
+{
+    "name": "com.bitemdev.narrative-importer",
+    "version": "1.0.0",
+    "displayName": "Narrative Spreadsheet Importer",
+    "description": "A tool to sync Google Sheets directly into ScriptableObjects.",
+    "unity": "6000.3",
+    "author": {
+      "name": "bitemdev",
+      "url": "https://github.com/bitemdev"
+    }
+  }
