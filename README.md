@@ -14,8 +14,8 @@ Unity Editor tool to sync Google Sheets directly into ScriptableObjects. No codi
 1. Open Unity and go to **Window > Package Manager**.
 2. Click the **+** button in the top left.
 3. Select **"Add package from git URL..."**
-4. Paste `https://github.com/bitemdev/narrative-importer.git`.
-   * *Pro tip: Lock to a specific version by adding the tag to the end of the URL, e.g., `https://github.com/bitemdev/narrative-importer.git#1.0.0`*
+4. Paste `https://github.com/bitemdev/com.bitemdev.narrative-importer.git`.
+   * *Pro tip: Lock to a specific version by adding the tag to the end of the URL, e.g., `https://github.com/bitemdev/com.bitemdev.narrative-importer.git#1.0.0`*
 
 ## Usage
 
